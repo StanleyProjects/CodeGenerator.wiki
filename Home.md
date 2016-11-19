@@ -1,4 +1,4 @@
 * [[Main|Main]]
-* Info
-* Server
-* Model
+* [[Info|Main]]
+* [[Server|Main]]
+* [[Models|Main]]
